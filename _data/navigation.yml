@@ -7,8 +7,6 @@
   url: /about/
 - title: Experience
   url: /experience/
-- title: Portfolio
-  url: /portfolio/
 - title: CV
   url: /cv/
 - title: Publications
@@ -19,3 +17,8 @@
 - title: GitHub
   url: https://github.com/michaelJwilson
   external: true
+- title: LinkedIn
+  url: https://www.linkedin.com/in/michael-j-wilson-phd-62a224b7/
+  external: true
+- title: Portfolio
+  url: /portfolio/
