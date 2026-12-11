@@ -19,11 +19,11 @@ permalink: /experience/
 <div class="exp-layout">
 <nav class="exp-nav" aria-label="Roles">
   <button class="exp-toggle" type="button" aria-expanded="false" aria-label="Show roles">›</button>
-  <a href="#princeton"><strong>Princeton University</strong><span class="exp-role">Associate Research Scholar</span><span class="exp-tag">Cancer copy-number detection in spatial transcriptomics</span></a>
-  <a href="#biomodal"><strong>biomodal</strong><span class="exp-role">Data Scientist</span><span class="exp-tag">Allele-specific methylation software</span></a>
-  <a href="#durham"><strong>Durham University</strong><span class="exp-role">Postdoctoral Associate</span><span class="exp-tag">Galaxy luminosity function for DESI</span></a>
-  <a href="#berkeley"><strong>Berkeley Lab</strong><span class="exp-role">Postdoctoral Fellow</span><span class="exp-tag">Co-lead, DESI Bright Galaxy Survey</span></a>
-  <a href="#edinburgh"><strong>University of Edinburgh</strong><span class="exp-role">PhD in Physics</span><span class="exp-tag">Fast calibration for galaxy surveys</span></a>
+  <a href="#princeton"><strong>Princeton University</strong><span class="exp-role">Associate Research Scholar</span><span class="exp-tag">Statistical inference for high-resolution gene expression maps</span></a>
+  <a href="#biomodal"><strong>biomodal</strong><span class="exp-role">Data Scientist</span><span class="exp-tag">Analysis &amp; validation of allele-specific methylation at scale</span></a>
+  <a href="#durham"><strong>Durham University</strong><span class="exp-role">Postdoctoral Associate</span><span class="exp-tag">Inference of the most precise luminosity functions in the local Universe</span></a>
+  <a href="#berkeley"><strong>Berkeley Lab</strong><span class="exp-role">Postdoctoral Fellow</span><span class="exp-tag">Recognised builder &amp; co-lead of BGS for the $70M DESI experiment</span></a>
+  <a href="#edinburgh"><strong>University of Edinburgh</strong><span class="exp-role">PhD in Physics</span><span class="exp-tag">Efficient algorithms for theory-based compression of models of galaxy clustering</span></a>
 </nav>
 <div class="exp-roles" markdown="1">
 
