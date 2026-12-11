@@ -28,6 +28,13 @@ img { max-width: 100%; height: auto; }
   background: linear-gradient(rgba(12, 15, 20, .05), rgba(12, 15, 20, .25)), var(--bg-image) center / cover no-repeat;
 }
 body.inner .backdrop { filter: brightness(.55) blur(2px); transform: scale(1.02); }
+/* Landing page: the survey dots whiter and sharper, in a layer of their own so the glow keeps its tone */
+body.home .backdrop { background: none; }
+body.home .backdrop::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(rgba(12, 15, 20, .05), rgba(12, 15, 20, .25)), var(--bg-image) center / cover no-repeat;
+  filter: brightness(1.9) contrast(1.25) grayscale(1);
+}
 /* Landing page: soft dark glow behind the central text, dots stay bright elsewhere */
 body.home .backdrop::after {
   content: ""; position: absolute; inset: 0;
