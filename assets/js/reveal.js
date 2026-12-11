@@ -88,3 +88,20 @@
   window.addEventListener('load', layout);
   layout();
 })();
+
+// Experience: the rail of roles opens on hover; its tab pins it open until
+// a role is chosen, Escape is pressed, or the page outside it is clicked.
+(function () {
+  var nav = document.querySelector('.exp-nav');
+  var tab = nav && nav.querySelector('.exp-toggle');
+  if (!tab) return;
+  function setOpen(open) {
+    nav.classList.toggle('open', open);
+    tab.setAttribute('aria-expanded', open ? 'true' : 'false');
+    tab.setAttribute('aria-label', open ? 'Hide roles' : 'Show roles');
+  }
+  tab.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+})();
