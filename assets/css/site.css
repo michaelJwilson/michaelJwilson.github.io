@@ -285,3 +285,6 @@ body.inner.scene-page .backdrop { filter: brightness(.08) blur(2px); }
 @media (max-width: 400px) {
   .topbar .button-row a { padding: .5em .5em; font-size: .64rem; letter-spacing: .06em; }
 }
+
+/* NB emphasis by colour alone: white text, normal weight */
+.hl { color: #fff; }
