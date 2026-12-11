@@ -54,7 +54,7 @@ I was lead developer of a commercial product for the analysis of protocol perfor
 Finally, I built and managed a scalable, reproducible [Nextflow](https://www.nextflow.io/) pipeline on GCP with Docker to classify colorectal cancer from epigenetic sequencing of a large patient cohort.
 </div>
 <div class="role-figure">
-{% include figure.html src="/assets/img/experience/biomodal-genome-forest.jpg" alt="Sight lines passing through a 3D map of clouds, as in the Lyman-alpha forest; here each sight line stands for a sequenced genome" %}
+{% include figure.html src="/assets/img/experience/biomodal-methylation.jpg" alt="Chemical structures of cytosine (top) and 5-methylcytosine (bottom); the methyl group (CH3) at carbon 5 is highlighted" class="tall" %}
 </div>
 </section>
 
