@@ -286,26 +286,40 @@ body.inner.scene-page .backdrop { filter: brightness(.08) blur(2px); }
   .topbar .button-row a { padding: .5em .5em; font-size: .64rem; letter-spacing: .06em; }
 }
 
-/* Experience: left bar of roles; links jump to each role, the current one is marked */
-.panel.wide:has(.exp-layout) { max-width: 1360px; }
-.exp-layout { display: grid; grid-template-columns: 220px 1fr; gap: 0 44px; align-items: start; }
-.exp-nav {
-  position: sticky; top: calc(var(--stick-top, 80px) + 24px); display: flex; flex-direction: column; gap: 4px;
-  border-left: 1px solid var(--line);
-}
-.scene-on .exp-nav { top: var(--stick-top, 80px); height: calc(100vh - var(--stick-top, 80px)); justify-content: center; }
-.exp-nav a {
-  display: block; padding: 9px 0 9px 16px; margin-left: -1px; border-left: 2px solid transparent;
-  color: var(--muted); line-height: 1.35; transition: color .2s ease, border-color .2s ease;
-}
+/* Experience: a rail of roles at the left edge; it opens on hover, or stays open when its tab is clicked */
+.exp-nav { display: flex; flex-direction: column; gap: 4px; border-left: 1px solid var(--line); margin-bottom: 2em; }
+.exp-nav a { display: block; padding: 9px 0 9px 16px; margin-left: -1px; border-left: 2px solid transparent; color: var(--muted); line-height: 1.35; transition: color .2s ease; }
 .exp-nav a:hover { color: var(--text); text-decoration: none; }
 .exp-nav a.active { color: #fff; border-left-color: var(--accent); }
 .exp-nav strong { display: block; font-size: .95rem; font-weight: 600; }
 .exp-nav .exp-role { display: block; color: var(--accent-2); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; margin: .25em 0 .2em; }
 .exp-nav .exp-tag { display: block; font-size: .8rem; }
-@media (max-width: 860px) {
-  .exp-layout { grid-template-columns: 1fr; }
-  .exp-nav { position: static; margin-bottom: 2em; }
+.exp-toggle { display: none; }
+@media (min-width: 861px) {
+  .exp-nav {
+    --rail: 44px; --open: 300px;
+    position: fixed; left: 0; top: var(--stick-top, 80px); bottom: 0; z-index: 40; width: var(--rail);
+    justify-content: center; gap: 2px; margin: 0; overflow: hidden; border-left: 0;
+    border-right: 1px solid rgba(255, 255, 255, .12); background: rgba(12, 15, 20, .55);
+    transition: width .25s ease, background .25s ease, box-shadow .25s ease;
+  }
+  .exp-nav:hover, .exp-nav.open { width: var(--open); background: #10141a; box-shadow: 12px 0 40px rgba(0, 0, 0, .5); }
+  .exp-nav a { position: relative; width: var(--open); margin: 0; padding: 10px 22px 10px var(--rail); border-left: 0; }
+  .exp-nav a::before {
+    content: ""; position: absolute; left: 18px; top: 16px; width: 8px; height: 8px; border-radius: 50%;
+    background: rgba(255, 255, 255, .35); transition: background .2s ease, box-shadow .2s ease;
+  }
+  .exp-nav a.active::before { background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+  .exp-nav a > * { opacity: 0; transition: opacity .2s ease; }
+  .exp-nav:hover a > *, .exp-nav.open a > * { opacity: 1; }
+  .exp-toggle {
+    display: block; position: absolute; top: 14px; left: 0; width: var(--rail); height: 36px; padding: 0;
+    border: 0; background: none; color: var(--muted); font-size: 1.4rem; line-height: 1; cursor: pointer;
+    transition: transform .25s ease, color .2s ease;
+  }
+  .exp-toggle:hover { color: #fff; }
+  .exp-nav.open .exp-toggle { transform: rotate(180deg); }
+}
 }
 
 /* NB emphasis by colour alone: white text, normal weight */

@@ -18,6 +18,7 @@ permalink: /experience/
 
 <div class="exp-layout">
 <nav class="exp-nav" aria-label="Roles">
+  <button class="exp-toggle" type="button" aria-expanded="false" aria-label="Show roles">›</button>
   <a href="#princeton"><strong>Princeton University</strong><span class="exp-role">Associate Research Scholar</span><span class="exp-tag">Cancer copy-number detection in spatial transcriptomics</span></a>
   <a href="#biomodal"><strong>biomodal</strong><span class="exp-role">Data Scientist</span><span class="exp-tag">Allele-specific methylation software</span></a>
   <a href="#durham"><strong>Durham University</strong><span class="exp-role">Postdoctoral Associate</span><span class="exp-tag">Galaxy luminosity function for DESI</span></a>
