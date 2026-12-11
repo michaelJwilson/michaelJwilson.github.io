@@ -8,6 +8,7 @@
   if (roles.length < 2) return;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var root = document.documentElement;
+  var links = [].slice.call(document.querySelectorAll('.exp-nav a'));
   var bar = document.querySelector('.topbar');
   var parent = roles[0].parentNode;
 
@@ -35,7 +36,7 @@
     root.style.setProperty('--stick-top', top + 'px');
     if (on) disable();
     var fits = window.innerWidth >= 860 && roles.every(function (r) { return r.offsetHeight <= view - 24; });
-    if (!fits) return;
+    if (!fits) { mark(current()); return; }
     enable();
     track.style.height = (view + (roles.length - 1) * SEG * view) + 'px';
     update();
@@ -57,11 +58,31 @@
       r.style.opacity = o.toFixed(3);
       r.style.visibility = o > 0.01 ? 'visible' : 'hidden';
     });
+    mark(Math.round(p));
   }
+
+  // Left bar: the current role is marked; a click scrolls to that role's hold point.
+  function mark(k) {
+    links.forEach(function (a, i) { a.classList.toggle('active', i === k); });
+  }
+  function current() {
+    var k = 0;
+    roles.forEach(function (r, i) { if (r.getBoundingClientRect().top < window.innerHeight / 2) k = i; });
+    return k;
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) {
+      if (!on) return;
+      e.preventDefault();
+      var y = track.getBoundingClientRect().top + window.pageYOffset - top + i * SEG * view;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      if (history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
+    });
+  });
 
   var ticking = false;
   window.addEventListener('scroll', function () {
-    if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; update(); }); }
+    if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; if (on) update(); else mark(current()); }); }
   }, { passive: true });
   window.addEventListener('resize', layout);
   window.addEventListener('load', layout);

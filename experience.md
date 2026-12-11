@@ -16,6 +16,16 @@ permalink: /experience/
   {% include figure.html src="/assets/img/experience/princeton-plot.png" alt="What it shows" caption="Optional caption" %}
 -->
 
+<div class="exp-layout">
+<nav class="exp-nav" aria-label="Roles">
+  <a href="#princeton"><strong>Princeton University</strong><span class="exp-role">Associate Research Scholar</span><span class="exp-tag">Cancer copy-number detection in spatial transcriptomics</span></a>
+  <a href="#biomodal"><strong>biomodal</strong><span class="exp-role">Data Scientist</span><span class="exp-tag">Allele-specific methylation software</span></a>
+  <a href="#durham"><strong>Durham University</strong><span class="exp-role">Postdoctoral Associate</span><span class="exp-tag">Galaxy luminosity function for DESI</span></a>
+  <a href="#berkeley"><strong>Berkeley Lab</strong><span class="exp-role">Postdoctoral Fellow</span><span class="exp-tag">Co-lead, DESI Bright Galaxy Survey</span></a>
+  <a href="#edinburgh"><strong>University of Edinburgh</strong><span class="exp-role">PhD in Physics</span><span class="exp-tag">Fast calibration for galaxy surveys</span></a>
+</nav>
+<div class="exp-roles" markdown="1">
+
 <section class="role" id="princeton" markdown="1">
 <div class="role-text" markdown="1">
 ## Princeton University
@@ -35,13 +45,13 @@ The method is validated on realistic simulations and on an ovarian cancer sample
 <section class="role" id="biomodal" markdown="1">
 <div class="role-text" markdown="1">
 ## biomodal
-<p class="meta">Computational Scientist · Cambridge, UK · 2022 – 2023</p>
+<p class="meta">Data Scientist · Cambridge, UK · 2022 – 2023</p>
 
-At biomodal, a Cambridge genomics startup, I was a core developer of the flagship [allele-specific methylation](https://biomodal.com/technology/variant-associated-methylation/) software, which measures methylation differences between the two parental copies of each gene. I helped take it from prototype to a commercial product used by customers, covering read pre-processing and quality control, statistical calling, analysis and reporting.
+At [biomodal](https://biomodal.com/), I was a core developer of the flagship [allele-specific methylation](https://biomodal.com/technology/variant-associated-methylation/) software, which measures methylation differences between the two parental copies of each gene. This was a key technological demonstration of biomodal's unique protocol and IP, and shipped to customers. The development included intermediate data structures and formats, inference, analysis and validation.
 
-I led analysis of protocol performance, biological validation and experimental design, with results presented at leading international genomics conferences (AGBT, Biology of Genomes), and represented biomodal at the [Seqera (Nextflow) Summit](https://summit.nextflow.io/2023/barcelona/speakers/michael-wilson/).
+I was lead developer of a commercial product for the analysis of protocol performance, biological validation and experimental design, with results presented at leading international genomics conferences (AGBT, Biology of Genomes), and also represented biomodal at the [Seqera (Nextflow) Summit](https://summit.nextflow.io/2023/barcelona/speakers/michael-wilson/).
 
-I also built and managed a scalable, reproducible [Nextflow](https://www.nextflow.io) pipeline on GCP with Docker to classify colorectal cancer from epigenetic sequencing of a large patient cohort; that work is submitted to PNAS.
+Finally, I built and managed a scalable, reproducible [Nextflow](https://www.nextflow.io/) pipeline on GCP with Docker to classify colorectal cancer from epigenetic sequencing of a large patient cohort.
 </div>
 <div class="role-figure">
 {% include figure.html src="/assets/img/experience/biomodal-genome-forest.jpg" alt="Sight lines passing through a 3D map of clouds, as in the Lyman-alpha forest; here each sight line stands for a sequenced genome" %}
@@ -91,3 +101,6 @@ I also reduced the ~100,000-galaxy VIPERS survey to summary statistics and used 
 {% include figure.html src="/assets/img/experience/edinburgh.jpg" alt="Edinburgh skyline from Calton Hill, with the castle and the Dugald Stewart Monument" caption="Edinburgh, from Calton Hill." %}
 </div>
 </section>
+
+</div>
+</div>
