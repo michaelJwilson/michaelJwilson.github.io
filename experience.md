@@ -21,11 +21,11 @@ permalink: /experience/
 ## Princeton University
 <p class="meta">Associate Research Scholar · 2024 – present</p>
 
-I lead development of [`cna-maste`](https://github.com/raphael-group/cna_maste), open-source software for the detection of [copy-number aberrations](https://www.genome.gov/genetics-glossary/Copy-Number-Variation-CNV) — gains and losses of DNA due to cancerous tumor growth — in high-resolution spatial transcriptomics. [Visium HD](https://www.10xgenomics.com/platforms/visium/product-family) by 10x Genomics and [StrataMap](https://www.illumina.com/products/by-brand/stratamap.html) by Illumina are leading protocols that map gene expression across a tissue slice.
+I lead development of [`cna_maste`](https://github.com/raphael-group/cna_maste), open-source software for the detection of [copy-number aberrations](https://www.genome.gov/genetics-glossary/Copy-Number-Variation-CNV) — erroneous copies of DNA common in cancer — in high-resolution spatial transcriptomics. [Visium HD](https://www.10xgenomics.com/platforms/visium/product-family) by 10x Genomics and [StrataMap](https://www.illumina.com/products/by-brand/stratamap.html) by Illumina are leading platforms that map gene expression with sufficient accuracy.
 
-By exploiting sparsity, graph-cut optimization, JAX and a carefully chosen inductive bias, `cna-maste` improves sensitivity and recall by ~20% over existing methods, and scales inference to ~100K pixels in minutes — more than 20× the size of current datasets.
+By exploiting count sparsity, discrete optimization with graph cuts, autodiff and inductive bias, `cna_maste` improves sensitivity and recall by ~20% over existing methods, and scales inference to ~100K pixels in minutes. It achieves state-of-the-art results on datasets 20× the size of current ones.
 
-The method is validated on simulations and on an ovarian cancer sample, and a first-author manuscript has been submitted.
+The method is validated on realistic simulations and on an ovarian cancer sample.
 </div>
 <div class="role-figure">
 {% include figure.html src="/assets/img/experience/princeton-spatial.jpg" alt="Spatial transcriptomics map of a tumor tissue section, coloured by region" %}
