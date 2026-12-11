@@ -14,11 +14,11 @@
 - title: Talks
   url: /talks/
   flag: show_talks   # only shown when show_talks: true in _config.yml
-- title: GitHub
-  url: https://github.com/michaelJwilson
-  external: true
 - title: LinkedIn
   url: https://www.linkedin.com/in/michael-j-wilson-phd-62a224b7/
+  external: true
+- title: GitHub
+  url: https://github.com/michaelJwilson
   external: true
 - title: Portfolio
   url: /portfolio/
