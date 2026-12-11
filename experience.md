@@ -63,9 +63,9 @@ Finally, I built and managed a scalable, reproducible [Nextflow](https://www.nex
 ## Durham University
 <p class="meta">Postdoctoral Associate · UK · 2021 – 2022</p>
 
-At Durham I designed and built the core inference pipeline for the luminosity function of the DESI Bright Galaxy Survey — how many galaxies exist at each brightness in the local Universe — developing optimal statistical estimators that run on high-performance computing for more than 10 million galaxies.
+At Durham I designed and built the core inference pipeline for the luminosity function of the [DESI](https://www.desi.lbl.gov/) Bright Galaxy Survey — how many galaxies exist at each brightness in the local Universe — developing <span class="hl">optimal statistical estimators</span> that run on <span class="hl">distributed high-performance computing</span> for more than 10 million galaxies.
 
-The result is the most precise measurement to date: it reaches unprecedentedly faint galaxies, with much smaller errors than the previous benchmark (GAMA), and is published in [MNRAS (2026)](https://arxiv.org/abs/2511.01803).
+The result is the most precise measurement to date: it reaches unprecedentedly faint galaxies, with much smaller errors than previous benchmarks and is published in [MNRAS (2026)](https://arxiv.org/abs/2511.01803).
 </div>
 <div class="role-figure">
 {% include figure.html src="/assets/img/experience/durham-telescope.jpg" alt="The Mayall Telescope dome on Kitt Peak under a starry sky at dusk" caption="The Mayall Telescope at Kitt Peak, home of the DESI instrument." %}

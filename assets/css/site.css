@@ -307,3 +307,6 @@ body.inner.scene-page .backdrop { filter: brightness(.08) blur(2px); }
   .exp-layout { grid-template-columns: 1fr; }
   .exp-nav { position: static; margin-bottom: 2em; }
 }
+
+/* NB emphasis by colour alone: white text, normal weight */
+.hl { color: #fff; }
