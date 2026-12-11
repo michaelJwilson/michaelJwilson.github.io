@@ -80,9 +80,9 @@ The result is the most precise measurement to date: it reaches unprecedentedly f
 
 At Berkeley Lab I co-led the Bright Galaxy Survey team for the $70M [DESI](https://desi.lbl.gov) experiment, owning its science goals, survey design and software, which met strict Department of Energy performance requirements.
 
-I developed model-based metrics and algorithms to maximize survey efficiency, which run in production and underpin the survey's downstream science ([Hahn et al. 2022](https://iopscience.iop.org/article/10.3847/1538-3881/accff8/pdf); [Ruiz-Macias et al. 2020](https://academic.oup.com/mnras/article/502/3/4328/6127300); [Myers et al. 2023](https://iopscience.iop.org/article/10.3847/1538-3881/aca5f9/pdf)).
+I developed statistical estimators that maximize survey efficiency by predicting a signal-to-noise metric calibrated on exposure telemetry (transparency, extinction); they run in production and underpin the survey's downstream science ([Hahn et al. 2022](https://iopscience.iop.org/article/10.3847/1538-3881/accff8/pdf); [Ruiz-Macias et al. 2020](https://academic.oup.com/mnras/article/502/3/4328/6127300); [Myers et al. 2023](https://iopscience.iop.org/article/10.3847/1538-3881/aca5f9/pdf)).
 
-I also led the science case for a [next-generation high-redshift survey](https://iopscience.iop.org/article/10.1088/1475-7516/2019/10/015) — simulations, forecasts and comparisons of competing instruments — which is a key component of the five-year extension. I was <span class="hl">awarded DESI "Builder" status for critical contributions</span> to the survey.
+I also led the science case and design for a [next-generation high-redshift survey](https://iopscience.iop.org/article/10.1088/1475-7516/2019/10/015), built on simulations and forecasts across a range of experimental configurations; it is a key component of the five-year extension. I was <span class="hl">awarded DESI "Builder" status for critical contributions</span> to the survey.
 </div>
 <div class="role-figure">
 {% include figure.html src="/assets/img/experience/berkeley.jpg" alt="Sather Tower at UC Berkeley at sunset, with the Golden Gate Bridge across the bay" caption="Berkeley at sunset, looking out to the Golden Gate." %}
@@ -94,7 +94,7 @@ I also led the science case for a [next-generation high-redshift survey](https:/
 ## University of Edinburgh
 <p class="meta">PhD in Physics · UK · 2012 – 2017</p>
 
-For my PhD I designed a [calibration method](http://mnras.oxfordjournals.org/content/early/2016/10/08/mnras.stw2576.abstract) for large-scale parameter inference with galaxy surveys that runs 1,000× faster while improving accuracy; it has been adopted as standard by major international collaborations.
+For my PhD I designed [efficient algorithms](http://mnras.oxfordjournals.org/content/early/2016/10/08/mnras.stw2576.abstract) for the theory-based compression of models of galaxy clustering, making large-scale parameter inference with galaxy surveys 1,000× faster while improving accuracy; the method has been adopted as standard by major international collaborations. It was validated on idealized and realistic simulations of how galaxy populations are distributed, and calibrated on real observations.
 
 I also reduced the ~100,000-galaxy VIPERS survey to summary statistics and used them to measure the cosmic growth rate to ~10% precision, finding it consistent with General Relativity.
 </div>
