@@ -37,7 +37,7 @@ The method is validated on realistic simulations and on an ovarian cancer sample
 ## biomodal
 <p class="meta">Computational Scientist · Cambridge, UK · 2022 – 2023</p>
 
-At biomodal, a Cambridge genomics startup, I was a core developer of the flagship [allele-specific methylation](https://biomodal.com/technology/variant-associated-methylation/) software, which measures methylation differences between the two parental copies of each gene. I helped take it from prototype to a commercial product used by customers, covering read pre-processing and quality control, statistical calling, analysis and reporting.
+At [biomodal](https://biomodal.com/), a Cambridge genomics startup, I was a core developer of the flagship [allele-specific methylation](https://biomodal.com/technology/variant-associated-methylation/) software, which measures methylation differences between the two parental copies of each gene. I helped take it from prototype to a commercial product used by customers, covering read pre-processing and quality control, statistical calling, analysis and reporting.
 
 I led analysis of protocol performance, biological validation and experimental design, with results presented at leading international genomics conferences (AGBT, Biology of Genomes), and represented biomodal at the [Seqera (Nextflow) Summit](https://summit.nextflow.io/2023/barcelona/speakers/michael-wilson/).
 
