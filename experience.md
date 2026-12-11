@@ -16,6 +16,16 @@ permalink: /experience/
   {% include figure.html src="/assets/img/experience/princeton-plot.png" alt="What it shows" caption="Optional caption" %}
 -->
 
+<div class="exp-layout">
+<nav class="exp-nav" aria-label="Roles">
+  <a href="#princeton"><strong>Princeton University</strong><span class="exp-role">Associate Research Scholar</span><span class="exp-tag">Cancer copy-number detection in spatial transcriptomics</span></a>
+  <a href="#biomodal"><strong>biomodal</strong><span class="exp-role">Data Scientist</span><span class="exp-tag">Allele-specific methylation software</span></a>
+  <a href="#durham"><strong>Durham University</strong><span class="exp-role">Postdoctoral Associate</span><span class="exp-tag">Galaxy luminosity function for DESI</span></a>
+  <a href="#berkeley"><strong>Berkeley Lab</strong><span class="exp-role">Postdoctoral Fellow</span><span class="exp-tag">Co-lead, DESI Bright Galaxy Survey</span></a>
+  <a href="#edinburgh"><strong>University of Edinburgh</strong><span class="exp-role">PhD in Physics</span><span class="exp-tag">Fast calibration for galaxy surveys</span></a>
+</nav>
+<div class="exp-roles" markdown="1">
+
 <section class="role" id="princeton" markdown="1">
 <div class="role-text" markdown="1">
 ## Princeton University
@@ -91,3 +101,6 @@ I also reduced the ~100,000-galaxy VIPERS survey to summary statistics and used 
 {% include figure.html src="/assets/img/experience/edinburgh.jpg" alt="Edinburgh skyline from Calton Hill, with the castle and the Dugald Stewart Monument" caption="Edinburgh, from Calton Hill." %}
 </div>
 </section>
+
+</div>
+</div>
