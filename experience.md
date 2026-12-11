@@ -67,11 +67,11 @@ The result is the most precise measurement to date: it reaches unprecedentedly f
 ## Lawrence Berkeley National Lab
 <p class="meta">Postdoctoral Fellow · 2017 – 2021</p>
 
-At Berkeley Lab I co-led the Bright Galaxy Survey team for the $70M [DESI](https://desi.lbl.gov) experiment, owning its science goals, survey design and software, which had to meet strict Department of Energy performance requirements.
+At Berkeley Lab I co-led the Bright Galaxy Survey team for the $70M [DESI](https://desi.lbl.gov) experiment, owning its science goals, survey design and software, which met strict Department of Energy performance requirements.
 
 I developed statistical estimators and target-selection algorithms that maximize survey efficiency; they run in production on every observation and underpin the survey's downstream science ([Hahn et al. 2022](https://iopscience.iop.org/article/10.3847/1538-3881/accff8/pdf); [Ruiz-Macias et al. 2020](https://academic.oup.com/mnras/article/502/3/4328/6127300); [Myers et al. 2023](https://iopscience.iop.org/article/10.3847/1538-3881/aca5f9/pdf)).
 
-I also led the science case for a [next-generation high-redshift survey](https://iopscience.iop.org/article/10.1088/1475-7516/2019/10/015) — simulations, forecasts and comparisons of competing instruments — which was incorporated as a key component of the five-year DESI-II extension. I was awarded DESI "Builder" status for critical contributions to the survey.
+I also led the science case for a [next-generation high-redshift survey](https://iopscience.iop.org/article/10.1088/1475-7516/2019/10/015) — simulations, forecasts and comparisons of competing instruments — which was incorporated as a key component of the five-year DESI-II extension. I was <span class="hl">awarded DESI "Builder" status for critical contributions</span> to the survey.
 </div>
 <div class="role-figure">
 {% include figure.html src="/assets/img/experience/berkeley.jpg" alt="Sather Tower at UC Berkeley at sunset, with the Golden Gate Bridge across the bay" caption="Berkeley at sunset, looking out to the Golden Gate." %}
